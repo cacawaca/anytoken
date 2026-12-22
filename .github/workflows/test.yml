@@ -23,7 +23,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest]
+        # Python 3.9 has no build for newer Ubuntu images, so the Ubuntu version is fixed.
+        os: [ubuntu-24.04, windows-latest]
         python: ["3.9", "3.14"]
     runs-on: ${{ matrix.os }}
     steps:
