@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 397" width="1200" height="397" role="img" aria-label="anytoken: Search that finds words in any language">
+<clipPath id="c"><rect width="1200" height="397" rx="14"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1200" height="397" fill="#15181B"/>
+<rect width="1200" height="196" fill="#6FCFB0"/>
+<text x="48" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="76" font-weight="700" letter-spacing="-3" fill="#15181B">anytoken</text>
+<text x="51" y="156" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="29" fill="#15181B">Search that finds words in any language</text>
+<text x="1152" y="52" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#15181B">Building AI apps</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#B9C0C6">
+<text x="48" y="246" xml:space="preserve">import { tokenize } from 'anytoken';</text>
+<text x="48" y="273" xml:space="preserve"></text>
+<text x="48" y="300" xml:space="preserve">console.log(tokenize('Köln, ЁЛКА, किताब')); // ["koln", "елка", "किताब"]</text>
+<text x="48" y="327" xml:space="preserve">console.log(tokenize('数据库 v2')); // ["数", "数据", "据", "据库", "库", "v2"]</text>
+<text x="48" y="354" xml:space="preserve">console.log(tokenize('getUserName', { identifiers: true })); // ["getusername", "get", "user", …</text>
+</g>
+</g>
+</svg>

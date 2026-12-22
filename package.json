@@ -1,0 +1,46 @@
+{
+  "name": "anytoken",
+  "version": "0.1.0",
+  "description": "A search tokenizer for any language without a language setting: BM25, SQLite FTS5, minisearch. Same results in JavaScript and Python.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "files": [
+    "src",
+    "README.ru.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "tokenizer",
+    "search",
+    "bm25",
+    "fts5",
+    "multilingual",
+    "unicode",
+    "cjk",
+    "chinese",
+    "japanese",
+    "korean",
+    "thai",
+    "arabic",
+    "hindi",
+    "rag",
+    "minisearch"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/anytoken.git"
+  }
+}

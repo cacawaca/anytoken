@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anytoken"
+version = "0.1.0"
+description = "A search tokenizer for any language without a language setting: BM25, SQLite FTS5. Same results in Python and JavaScript."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["tokenizer", "search", "bm25", "fts5", "multilingual", "unicode", "cjk", "rag"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/cacawaca/anytoken"
+
+[tool.setuptools]
+packages = ["anytoken"]
+
+[tool.setuptools.package-data]
+anytoken = ["py.typed"]
